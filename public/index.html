@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VibeRoom — Feed</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<nav class="navbar">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <header class="navbar">
+    <h1 id="logo">VibeRoom</h1>
+    <nav id="navigation">
+      <a href="/index.html">Feed</a>
+      <a href="/chat.html">Chat</a>
+      <a href="/login.html">Login</a>
+    </nav>
+</nav>
+<body>
+  
+  </header>
+
+  <main>
+    <section id="create-post">
+      <h2>New Post</h2>
+      <form id="post-form">
+        <input type="text" id="author-input" placeholder="Your name" required>
+        <input type="text" id="caption-input" placeholder="What's the vibe?" required>
+        <input type="url" id="image-input" placeholder="Image URL (optional)">
+        <button type="submit">Drop Post</button>
+      </form>
+    </section>
+
+    <section id="feed-container">
+      <!-- Posts load here dynamically -->
+    </section>
+  </main>
+
+  <script src="/js/feed.js"></script>
+</body>
+</html>

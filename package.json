@@ -1,0 +1,25 @@
+{
+  "name": "viberoom",
+  "version": "1.0.0",
+  "description": "Your private social circle. VibeRoom is a web app designed for close friend groups, combining a chronological daily photo and poll feed with disappearing direct messaging—free from public algorithmic noise.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/viberoom-team/viberoom.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/viberoom-team/viberoom/issues"
+  },
+  "homepage": "https://github.com/viberoom-team/viberoom#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
